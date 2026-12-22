@@ -1,32 +1,29 @@
 # VolkerHoja
-### Hey, I'm Volker! 👋
+# Hi, I'm Volker 👋
 
-I'm passionate about making AI accessible to product people, helping underrepresented folks thrive in tech. I've keynoted alongside tech CEOs, reached 10M+ developers globally, and created frameworks that help developers turn their expertise into career acceleration. I currently work at Telebot as a Product Management Advocate.
+Senior technology project, programme and product leader with 20 years in B2B **smart energy, IoT, telematics and SaaS**. I take hardware-software products from business case to launch and roll-out, and I build working prototypes myself with AI instead of waiting for a first version.
 
-> I believe AI should amplify human potential, not replace it. Let's build the future where product creation thrive alongside AI.
+## 🎯 What I Do
 
-🎯 **What I Do**
+* **Energy & e-mobility:** EV charging, battery storage (BESS), energy management, dynamic tariffs and billing
+* **Telematics & mobility:** fleet and truck telematics platforms at Volvo (Dynafleet), ZF (SCALAR), VAB-KBC, Chevin (FleetWave) and Be-Mobile
+* **IoT & SaaS delivery:** stage-gated product introduction (business case → PDR → CDR → release), production ramp-up, customer roll-outs
+* **Building with AI:** [shadow-billing](https://github.com/vhoja/shadow-billing) bills 350 households on real day-ahead prices and explains every deviation in a utility's Excel ([live demo](https://shadow-billing-demo.streamlit.app))
+* **Knowledge as a system:** an Obsidian + GitHub vault that holds 20 years of project and domain knowledge plus my AI prompt library, and a rules-based trading desk with research notes and a trade journal (both private)
 
-- **AI Education**: Scaling GitHub Copilot adoption and teaching developers to build with AI
-- **Developer Advocacy**: Creating content that reaches millions of developers worldwide
-- **Framework Creation**: Built the C.O.D.E. Framework for strategic developer content creation
-- **Community Building**: Supporting women and underrepresented developers in tech
-- **Founder**: Created [VibeCodeHer Academy](https://www.linkedin.com/company/vibecodeher-academy/) to turn ideas into apps in 48 hours - no coding required
+## Technical Focus
 
-### Technical Focus
 ```js
-const kedasha = {
-  expertise: ["GitHub Copilot", "LLMs", "AI/ML", "Python", "JavaScript"],
-  passion: ["Developer Education", "AI Accessibility", "Career Growth"],
-  currentProjects: ["NoseKnows ML Demo", "Quibit Mobile App"],
-  teaching: ["Vibe Coding", "C.O.D.E. Framework", "AI Integration"]
+const volker = {
+  domains: ["Smart energy", "EV charging", "BESS", "Telematics", "IoT", "SaaS"],
+  delivery: ["Stage-gated NPI", "Agile & hybrid", "Roll-out & ramp-up", "Supplier & customer management", Stakeholder & Key Account Management"],
+  building: ["Python", "Streamlit", "Claude / Claude Code", "Obsidian", "Git"],
+  currentProjects: ["shadow-billing", "knowledge-vault", "trading-desk"]
 }
 ```
 
+## 🌟 Let's Connect!
 
-🌟 **Let's Connect!**
-
-- 🔗 Website: https://volkerhoja.me/
-- 📱 Social: on all platforms
-- 💼 LinkedIn: [Volker Hoja](https://www.linkedin.com/in/volkerhoja)
-- 📧 Project: [TELEBOT](https://www.telebot.be) for dev tips and projects you can build to learn and earn
+* 🔗 About me: [volkerhoja.me](https://volkerhoja.me/)
+* 💼 LinkedIn: [Volker Hoja](https://www.linkedin.com/in/volkerhoja)
+* 🧭 Website: [telebot.be](https://www.telebot.be/)
