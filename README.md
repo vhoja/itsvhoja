@@ -16,7 +16,7 @@ Senior technology project, programme and product leader with 20 years in B2B **s
 ```js
 const volker = {
   domains: ["Smart energy", "EV charging", "BESS", "Telematics", "IoT", "SaaS"],
-  delivery: ["Stage-gated NPI", "Agile & hybrid", "Roll-out & ramp-up", "Supplier & customer management", Stakeholder & Key Account Management"],
+  delivery: ["Stage-gated NPI", "Agile & hybrid", "Roll-out & ramp-up", "Supplier & customer management", "Stakeholder & Key Account Management"],
   building: ["Python", "Streamlit", "Claude / Claude Code", "Obsidian", "Git"],
   currentProjects: ["shadow-billing", "knowledge-vault", "trading-desk"]
 }
