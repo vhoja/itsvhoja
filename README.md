@@ -1,7 +1,7 @@
 # VolkerHoja
 # Hi, I'm Volker 👋
 
-Senior technology project, programme and product leader with 20 years in B2B **smart energy, IoT, telematics and SaaS**. I take hardware-software products from business case to launch and roll-out, and I build working prototypes myself with AI instead of waiting for a first version.
+Senior technology project, programme and product leader with 24 years in B2B **smart energy, IoT, telematics and SaaS**. I take hardware-software products from business case to launch and roll-out, and I build working prototypes myself with AI instead of waiting for a first version.
 
 ## 🎯 What I Do
 
